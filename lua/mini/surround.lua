@@ -2115,7 +2115,7 @@ end
 H.region_is_empty = function(region) return region.to == nil end
 
 -- Flash highlight of action range --------------------------------------------
-H.flash_duration = 650
+H.flash_duration = 700
 H.flash_timer = (vim.uv or vim.loop).new_timer()
 H.flash_buf_id = nil
 -- Incremented on every new flash so that a stale scheduled clear is skipped
